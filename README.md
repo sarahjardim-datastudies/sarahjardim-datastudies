@@ -1,16 +1,144 @@
-## Hi there 👋
+# Hello, world 👋, Meu nome é Sarah Jardim
 
-<!--
-**sarahjardim-datastudies/sarahjardim-datastudies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Data Analyst | Business Intelligence | Data Governance**  
+🇧🇷 Belo Horizonte, MG - Brasil
 
-Here are some ideas to get you started:
+Atuo na área de dados desde 2023, desenvolvendo soluções de **Business Intelligence, Governança de Dados e Analytics**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho experiência com **SQL, Power BI, Python e processos ETL**, atuando na construção de dashboards, estruturação de bases analíticas, Data Lineage, Catálogo de Dados e melhoria da qualidade das informações.
+
+Meu objetivo é conectar **dados, processos e estratégia**, transformando informações em insights para apoiar decisões de negócio.
+
+---
+
+## 🌐 Onde me encontrar
+
+<p align="left">
+  <a href="mailto:sjardimlana@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sjardimlana%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/sarahjardim">
+    <img src="https://img.shields.io/badge/LinkedIn-Sarah%20Jardim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/sarahjardim-datastudies">
+    <img src="https://img.shields.io/badge/GitHub-Data%20Studies-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+## 🧠 O que eu faço
+
+📊 Desenvolvimento de dashboards estratégicos em Power BI  
+🗄️ Modelagem e estruturação de dados para Analytics  
+🔄 Desenvolvimento e monitoramento de processos ETL  
+🔎 Data Governance, Data Lineage e Catálogo de Dados  
+📈 Análises de indicadores e geração de insights de negócio  
+⚙️ Automação de processos e melhoria operacional  
+
+---
+
+## 💼 Experiência
+
+### 📍 Localiza&Co — Assistente de Informações Gerenciais
+
+Atuação no time de Business Intelligence da Gerência de Planejamento e Excelência do Contato com o Cliente (GEPEX).
+
+Principais atividades:
+
+- Desenvolvimento de soluções de **Data Lineage utilizando Power BI**
+- Estruturação e relacionamento de objetos de banco de dados
+- Desenvolvimento de Catálogo de Dados utilizando SQL
+- Execução e sustentação de cargas utilizando SSIS e Python
+- Monitoramento da qualidade e disponibilidade dos dados
+
+**Stack:** SQL Server | SSIS | Power BI | SQL | Python | ETL | Excel
+
+
+### 📍 D4U Immigration — Assistente de Processos e Dados
+
+Atuação na integração entre processos operacionais e dados.
+
+- Modelagem de processos utilizando BPMN (AS IS / TO BE)
+- Desenvolvimento de automações no HubSpot CRM
+- Levantamento de requisitos e análise de dados
+- Construção de dashboards de Customer Experience
+
+**Stack:** Power BI | HubSpot | BPMN | ETL | CRM
+
+
+### 📍 CNH Industrial — Estagiária de Data & Analytics
+
+Atuação com dados estratégicos e governança.
+
+- Desenvolvimento de dashboards executivos em Power BI
+- Construção de indicadores para acompanhamento de projetos
+- Análise de dados do ServiceNow para indicadores de SLA
+- Documentação técnica e organização de fontes de dados
+
+**Stack:** Power BI | SQL | Databricks | Data Governance
+
+---
+
+## 🛠️ Tecnologias
+
+### 📊 Business Intelligence
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=000)
+![DAX](https://img.shields.io/badge/DAX-Analytics-107C10?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### 🗄️ Banco de Dados
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=database&logoColor=white)
+
+### 🔄 Dados & Engenharia
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SSIS](https://img.shields.io/badge/SSIS-Data%20Integration-0078D4?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+
+### 🏗️ Processos & Governança
+
+![Data Governance](https://img.shields.io/badge/Data%20Governance-4B0082?style=for-the-badge)
+![BPMN](https://img.shields.io/badge/BPMN-Process%20Modeling-F7931E?style=for-the-badge)
+
+---
+
+## 🎓 Formação
+
+🎓 **Bacharelado em Sistemas de Informação**  
+Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
+
+📚 Atualmente aprofundando conhecimentos em:
+- Arquitetura de Dados
+- Governança de Dados
+- Data Quality
+- Business Intelligence
+
+---
+
+## 🏆 Reconhecimentos
+
+🥈 **2º Lugar — Projeto de TCC: Técnicas, Métodos e Abordagens para a Implementação de Business Intelligence: Uma Revisão da Literatura**
+
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sarahjardim-datastudies&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarahjardim-datastudies&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🚀 Minha visão
+
+> "Dados só geram valor quando estão organizados, confiáveis e conectados aos objetivos do negócio."
+
+⭐ Explorando o universo de Dados, BI e Governança.  
+🤝 Aberta para conexões e oportunidades na área de Governança de Dados.
