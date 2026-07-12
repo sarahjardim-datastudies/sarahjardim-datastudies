@@ -48,7 +48,7 @@ Atuação no time de Business Intelligence da Gerência de Planejamento e Excel�
 
 Principais atividades:
 
-- Desenvolvimento de soluções de **Data Lineage utilizando Power BI**
+- Desenvolvimento de soluções de Data Lineage utilizando Power BI
 - Estruturação e relacionamento de objetos de banco de dados
 - Desenvolvimento de Catálogo de Dados utilizando SQL
 - Execução e sustentação de cargas utilizando SSIS e Python
@@ -121,7 +121,7 @@ Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
 
 ## 🏆 Reconhecimentos
 
-🥈 **2º Lugar — Projeto de TCC: Técnicas, Métodos e Abordagens para a Implementação de Business Intelligence: Uma Revisão da Literatura**
+🥈 **2º Lugar — TCC sobre Business Intelligence e cultura data-driven nas organizações: uma revisão sistemática da literatura sobre fatores de sucesso e desafios de implementação***
 
 ---
 
