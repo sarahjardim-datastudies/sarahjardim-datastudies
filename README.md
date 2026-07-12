@@ -88,16 +88,13 @@ Atuação com dados estratégicos e governança.
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=000)
 
-### 🗄️ Banco de Dados
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=database&logoColor=white)
-
 ### 🔄 Dados & Engenharia
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SSIS](https://img.shields.io/badge/SSIS-Data%20Integration-0078D4?style=for-the-badge)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=database&logoColor=white)
 
 ### 🏗️ Processos & Governança
 
@@ -108,7 +105,10 @@ Atuação com dados estratégicos e governança.
 
 ## 🎓 Formação
 
-🎓 **Bacharelado em Sistemas de Informação**  
+🎓 **Bacharelado em Sistemas de Informação - Concluído**  
+Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
+
+🎓 **Pós Graduação em Arquitetura e Estratégia de Dados - Em andamento**  
 Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
 
 📚 Atualmente aprofundando conhecimentos em:
