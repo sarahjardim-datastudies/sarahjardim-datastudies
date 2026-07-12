@@ -131,6 +131,8 @@ Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
 
 🥈 **2º Lugar — TCC sobre Business Intelligence e cultura data-driven nas organizações: uma revisão sistemática da literatura sobre fatores de sucesso e desafios de implementação**
 
+Estudo sobre a implementação de Business Intelligence e a construção de uma cultura orientada por dados, analisando tecnologias, métodos e desafios organizacionais. O projeto resultou na elaboração de um **framework de maturidade analítica**, estruturado para apoiar a evolução das organizações em sua jornada de dados, desde análises descritivas até aplicações analíticas avançadas.
+
 ---
 
 ## 🚀 Minha visão
