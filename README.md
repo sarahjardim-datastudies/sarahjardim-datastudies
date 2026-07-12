@@ -133,6 +133,9 @@ Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
 
 Estudo sobre a implementação de Business Intelligence e a construção de uma cultura orientada por dados, analisando tecnologias, métodos e desafios organizacionais. O projeto resultou na elaboração de um **framework de maturidade analítica**, estruturado para apoiar a evolução das organizações em sua jornada de dados, desde análises descritivas até aplicações analíticas avançadas.
 
+<img width="1536" height="1024" alt="Framework de maturidade analítica" src="https://github.com/user-attachments/assets/9b8206d5-683e-4687-b137-a8d5aedf2742" />
+
+
 ---
 
 ## 🚀 Minha visão
