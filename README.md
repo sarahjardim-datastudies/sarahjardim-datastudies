@@ -1,4 +1,4 @@
-# Hello, world 👋, Meu nome é Sarah Jardim
+# Hello, world 👋, Meu nome é Sarah!
 
 🚀 **Data Analyst | Business Intelligence | Data Governance**  
 🇧🇷 Belo Horizonte, MG - Brasil
@@ -87,8 +87,6 @@ Atuação com dados estratégicos e governança.
 ### 📊 Business Intelligence
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=000)
-![DAX](https://img.shields.io/badge/DAX-Analytics-107C10?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ### 🗄️ Banco de Dados
 
@@ -124,15 +122,6 @@ Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
 ## 🏆 Reconhecimentos
 
 🥈 **2º Lugar — Projeto de TCC: Técnicas, Métodos e Abordagens para a Implementação de Business Intelligence: Uma Revisão da Literatura**
-
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sarahjardim-datastudies&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarahjardim-datastudies&layout=compact&theme=tokyonight" />
-</p>
 
 ---
 
