@@ -87,19 +87,27 @@ Atuação com dados estratégicos e governança.
 ### 📊 Business Intelligence
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=000)
+![DAX](https://img.shields.io/badge/DAX-Analytics-107C10?style=for-the-badge)
 
-### 🔄 Dados & Engenharia
+### 🗄️ Banco de Dados & Engenharia de Dados
 
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=database&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SSIS](https://img.shields.io/badge/SSIS-Data%20Integration-0078D4?style=for-the-badge)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=database&logoColor=white)
 
-### 🏗️ Processos & Governança
+### 🏛️ Data Governance
 
-![Data Governance](https://img.shields.io/badge/Data%20Governance-4B0082?style=for-the-badge)
+![Data Lineage](https://img.shields.io/badge/Data%20Lineage-4B0082?style=for-the-badge)
+![Data Catalog](https://img.shields.io/badge/Data%20Catalog-673AB7?style=for-the-badge)
+![Data Quality](https://img.shields.io/badge/Data%20Quality-00897B?style=for-the-badge)
+![Metadata](https://img.shields.io/badge/Metadata%20Management-455A64?style=for-the-badge)
+
+### 🔄 Processos & Automação
+
 ![BPMN](https://img.shields.io/badge/BPMN-Process%20Modeling-F7931E?style=for-the-badge)
+![HubSpot](https://img.shields.io/badge/HubSpot-CRM-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
 
 ---
 
@@ -121,7 +129,7 @@ Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
 
 ## 🏆 Reconhecimentos
 
-🥈 **2º Lugar — TCC sobre Business Intelligence e cultura data-driven nas organizações: uma revisão sistemática da literatura sobre fatores de sucesso e desafios de implementação***
+🥈 **2º Lugar — TCC sobre Business Intelligence e cultura data-driven nas organizações: uma revisão sistemática da literatura sobre fatores de sucesso e desafios de implementação**
 
 ---
 
