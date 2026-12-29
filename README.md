@@ -108,9 +108,6 @@ Atuação com Business Intelligence, indicadores e documentação de processos d
 🎓 **Bacharelado em Sistemas de Informação — Concluído**  
 Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
 
-🎓 **Pós-graduação em Arquitetura e Estratégia de Dados**  
-Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
-
 ---
 
 ## 🏆 Reconhecimentos
